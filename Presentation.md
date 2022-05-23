@@ -7,7 +7,8 @@
   > * Richard Ojeda
  
 ***Instrucciones:***
-Se debe de consultar acerca de Thread model vs Actor Model 
+Realizar una investigación acerca de Thread Model vs Actor Model
+
 Actividades:
 - Realizar un trabajo de consultas, haciendo enfasis en las diferencias
 - Implementar un ejemplo de ambos modelos, que muestre la diferencia 
