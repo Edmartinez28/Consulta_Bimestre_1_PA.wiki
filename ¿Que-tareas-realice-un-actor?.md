@@ -1,6 +1,9 @@
 •	Almacenar Información.
+
 •	Recibir mensajes de otros actores.
+
 •	Enviar mensajes a otros actores.
+
 •	Crear actores hijos
 
 La información que un actor contiene no debe ser modificada por otro actor secundariamente, por ejemplo: un actor A no puede establecer otros procesos que cambien el estado del Actor B sin enviar un mensaje al actor B solicitándole que realice ciertos cambios y pueda devolver un mensaje de vuelta al Actor A, de esta manera permite resguardar la información que contienen los actores.
