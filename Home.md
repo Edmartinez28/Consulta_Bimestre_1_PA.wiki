@@ -1,4 +1,4 @@
-# *Teoría acerca de las diferencias entre Thread Model y Actor Model*
+# *Consulta acerca de las diferencias entre Thread Model y Actor Model*
 
 ## Contenido
 
